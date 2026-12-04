@@ -411,7 +411,7 @@
     .legal-hero .eyebrow { color: var(--muted); margin-bottom: 1rem; }
     .legal-hero h1 { font-size: clamp(3rem,5vw,4.8rem); line-height: 1.05; }
     .legal-hero p:not(.eyebrow) { max-width: 70ch; margin-top: 1rem; color: var(--muted); }
-        .legal-layout { display: grid; grid-template-columns: 15rem minmax(0,1fr); gap: 4rem; padding-block: 3rem; align-items: start; }
+    .legal-layout { display: grid; grid-template-columns: 15rem minmax(0,1fr); gap: 4rem; padding-block: 3rem; align-items: start; }
     .legal-toc { position: sticky; top: 7rem; }
     .legal-toc details { padding: 1rem; border: 1px solid var(--line); }
     .legal-toc summary { min-height: 36px; font-size: .875rem; font-weight: 600; cursor: pointer; }
@@ -422,7 +422,7 @@
     .legal-copy section { margin-bottom: 2rem; }
     .legal-copy h2 { font-size: 2.2rem; line-height: 1.2; margin-bottom: 1rem; }
     .legal-copy h3 { margin-block: 1.2rem .5rem; font-size: 1.65rem; }
-    .legal-copy p, .legal-copy li { color: var(--coffee); font-size: .9375rem; }
+        .legal-copy p, .legal-copy li { color: var(--coffee); font-size: .9375rem; }
     .legal-copy p + p { margin-top: 1rem; }
     .legal-copy ul, .legal-copy ol { padding-left: 1.4rem; margin-block: 1rem; }
     .legal-copy li { margin-top: .5rem; }
@@ -575,6 +575,28 @@ body { font-size: 1rem; }
   .path-list li { padding-inline: 1rem; }
 }
 @media (max-width: 350px) { .header-book { display: none; } }
+
+/* ===== v4 imagery: hero visual, image bands, portrait slot ===== */
+.hero-visual { margin: 0; min-width: 0; }
+.hv-frame { position: relative; }
+.hv-main { border: 1px solid var(--line); background: var(--stone); overflow: hidden; }
+.hv-main img { display: block; width: 100%; height: auto; aspect-ratio: 5 / 4; object-fit: cover; }
+.hv-inset { position: absolute; left: 1rem; bottom: 1rem; width: 36%; border: 5px solid var(--paper); background: var(--paper); box-shadow: 0 22px 44px -26px rgba(36, 28, 23, .6); }
+.hv-inset img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.hero-home { padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+.workbench-wrap .workbench { max-width: 920px; margin-inline: auto; }
+.image-band { padding-block: clamp(1.5rem, 3.5vw, 3rem); }
+.image-band figure { margin: 0; }
+.image-band .editorial-photo img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; }
+.image-band.band-narrow .wrap > figure { max-width: 880px; margin-inline: auto; }
+.image-band.band-narrow .editorial-photo img { aspect-ratio: 16 / 9; }
+.portrait-slot { margin-bottom: 1.2rem; }
+.portrait-slot[hidden] { display: none; }
+.portrait-slot .editorial-photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+@media (max-width: 700px) {
+  .image-band .editorial-photo img { aspect-ratio: 16 / 10; }
+  .hv-inset { left: .75rem; bottom: .75rem; width: 38%; border-width: 4px; }
+}
 
 </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://mirelpartners.com/#organization","name":"Mirèl Partners","url":"https://mirelpartners.com/","logo":{"@type":"ImageObject","url":"https://mirelpartners.com/icon-512.png","width":512,"height":512},"image":"https://mirelpartners.com/images/mirel-og-1200.jpg","email":"delora@mirelpartners.com","sameAs":["https://www.instagram.com/mirelpartners/","https://www.youtube.com/@mirelpartners","https://www.linkedin.com/company/mirelmarketing/"],"description":"AI Intelligence & Orchestration for Aesthetics, Wellness & Longevity. Current focus: established U.S. med spas and medical aesthetics practices.","areaServed":{"@type":"Country","name":"United States"},"knowsAbout":["AI workflow design","AI governance","Revenue intelligence","Patient journey analysis","Med spa operations","Business intelligence"],"founder":{"@id":"https://mirelpartners.com/about.html#founder"}},{"@type":"Person","@id":"https://mirelpartners.com/about.html#founder","name":"Irem Delora","jobTitle":"Founder","worksFor":{"@id":"https://mirelpartners.com/#organization"},"url":"https://mirelpartners.com/about.html"},{"@type":"WebSite","@id":"https://mirelpartners.com/#website","name":"Mirèl Partners","url":"https://mirelpartners.com/","publisher":{"@id":"https://mirelpartners.com/#organization"},"inLanguage":"en-US"},{"@type":"WebPage","@id":"https://mirelpartners.com/terms-and-conditions.html#webpage","url":"https://mirelpartners.com/terms-and-conditions.html","name":"Terms & Conditions | Mirèl Partners","description":"Website terms and conditions for Mirèl Partners.","isPartOf":{"@id":"https://mirelpartners.com/#website"},"about":{"@id":"https://mirelpartners.com/#organization"},"inLanguage":"en-US","dateModified":"2026-11-27"},{"@type":"BreadcrumbList","@id":"https://mirelpartners.com/terms-and-conditions.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://mirelpartners.com/"},{"@type":"ListItem","position":2,"name":"Terms & Conditions","item":"https://mirelpartners.com/terms-and-conditions.html"}]}]}</script>
