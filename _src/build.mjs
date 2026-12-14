@@ -81,7 +81,7 @@ function render(slug,meta) {
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=${updated}">
+  <link rel="stylesheet" href="style.css?v=${updated}-blue">
   <script defer src="site.js?v=${updated}"></script>${noindex?'':`
   <link rel="canonical" href="${url(slug)}">
   <meta property="og:type" content="website">
