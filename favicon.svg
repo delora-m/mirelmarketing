@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#241c17"/><text x="32" y="46" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="46" fill="#f8f7f4">M</text><rect x="20" y="53" width="24" height="1.6" fill="#b3977e"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#10274b"/>
+  <path fill="#fff" d="M9 13h11l13 26 12-26h10v1.6l-4 .5v29.8l4 .5V47H41v-1.6l4-.5V18L31.6 47h-1.4L16 18.2v26.7l4.8.5V47H9v-1.6l4.4-.5V15.1L9 14.6Z"/>
+  <path fill="#9fc6fa" d="M20 52h24v2H20z"/>
+</svg>
