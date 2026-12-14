@@ -1,4 +1,4 @@
-import { anchor, link, book, tag, title, list, closing, accordions, icon, photo } from './ui.mjs'
+import { anchor, link, pdfLink, book, tag, title, list, closing, accordions, icon, photo } from './ui.mjs'
 
 const fields=[
   ['extra-revenue','Additional sales',2500],
@@ -108,14 +108,14 @@ const resources={
   <section class="block ice" id="brief"><div class="wrap split">
     ${title('Printable PDF','The Mirèl Orchestration Brief')}
     <div><p>Define what AI can do, who approves the work and when to stop. This five-page PDF includes a planning form, a wholesale example, a decision tree, a cost analysis and a readiness checklist.</p>
-    <div class="actions"><a class="button" href="downloads/Mirel_Orchestration_Brief.pdf?v=20261214-3" download>Download brief (PDF) ${icon('download')}</a></div></div>
+    <div class="actions">${pdfLink('Open brief (PDF)','downloads/Mirel_Orchestration_Brief.pdf?v=20261214-3','button')}</div></div>
   </div></section>
   <section class="block" id="resource-library"><div class="wrap">
     ${anchor('featured-ai')}${title('Field guides','Six free workbooks for your team','Each nine-page PDF includes industry research, a decision tree, three scenarios, a readiness scorecard and a fillable action plan. Save a copy before typing. No email address is required.')}
     <div id="resource-filters" hidden>${['All','Wholesale','E-commerce','Operations','Med spas'].map((s,i)=>`<button aria-pressed="${!i}">${s}</button>`).join('')}</div>
     <span id="resource-status" role="status"></span>
     <div id="workbook-grid">${guides.map(([id,category,name,desc,key])=>`<article data-group="${category}" id="workbook-${id}"><span class="label">${category}</span>
-      <h3>${name}</h3><p>${desc}</p><a class="text-link" aria-label="Open PDF workbook — ${name}" href="downloads/${key}?v=20261214-3">Open PDF ${icon('diagonal')}</a></article>`).join('')}
+      <h3>${name}</h3><p>${desc}</p>${pdfLink('Open PDF','downloads/'+key+'?v=20261214-3','text-link','Open PDF workbook — '+name)}</article>`).join('')}
     </div>
     <div id="watch">${link('Watch the AI for Med Spas series on YouTube','https://www.youtube.com/@mirelpartners','diagonal')}</div>
   </div></section>
