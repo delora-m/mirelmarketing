@@ -1,4 +1,4 @@
-import {anchor, link, book, tag, list, title, steps, faq, closing, imgHero, accordions, desk, photo, columns} from './ui.mjs'
+import {anchor, link, pdfLink, book, tag, list, title, steps, faq, closing, imgHero, accordions, desk, photo, columns} from './ui.mjs'
 
 const services = {
   title:'AI Consulting & Workflow Implementation for Beauty Commerce',
@@ -139,7 +139,7 @@ const clinics = {
       ${link('Read our data policy','privacy-policy.html#patient-data')}</div>
     <div>${anchor('research')}${anchor('ai-products')}${anchor('vendor-questions')}<h3>Questions to ask before choosing any AI vendor</h3>
     ${list(['Which information does it use and who can see it?','What agreements are required, including a business associate agreement if HIPAA applies?','Which actions require staff approval?','How can staff correct an error or work through an outage?','Can we track outcomes, workload and the full cost?','Can we export our data and leave?'])}
-    ${link('Open the reception workbook (PDF)','downloads/Mirel_Med_Spa_Reception.pdf?v=20261214-3')}</div>
+    ${pdfLink('Open the reception workbook (PDF)','downloads/Mirel_Med_Spa_Reception.pdf?v=20261214-3')}</div>
   </div></section>
   ${faq([
     ['Do you sell an AI receptionist?','We analyze the work first. If a product you own can handle it, we’ll show you where it fits. We can also design and implement connections across tools.'],

@@ -35,6 +35,9 @@ const paths = {
 export const icon = name => `<svg class="icon i-${name}" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">${paths[name]}</svg>`
 export const anchor = id => `<span id="${id}" class="target"></span>`
 export const tag = label => `<p class="eyebrow">${label}</p>`
+export function pdfLink(text,href,style='text-link',label=text) {
+  return `<a class="${style}" href="${esc(href)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(label)} (opens in a new tab)">${esc(text)} ${icon('diagonal')}</a>`
+}
 export function link(text,href,mark='arrow',style='text-link') {
   return `<a class="${style}" href="${esc(href)}">${text}${mark ? icon(mark) : ''}</a>`
 }
