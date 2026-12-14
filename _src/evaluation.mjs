@@ -107,15 +107,15 @@ const resources={
   </div></section>
   <section class="block ice" id="brief"><div class="wrap split">
     ${title('Printable PDF','The Mirèl Orchestration Brief')}
-    <div><p>Define what AI can do, who approves the work and when to stop. This two-page PDF includes a fillable form and an example for a skincare brand following up with a newly approved clinic.</p>
-    <div class="actions"><a class="button" href="downloads/Mirel_Orchestration_Brief.pdf?v=20261214-2" download>Download brief (PDF) ${icon('download')}</a></div></div>
+    <div><p>Define what AI can do, who approves the work and when to stop. This five-page PDF includes a planning form, a wholesale example, a decision tree, a cost analysis and a readiness checklist.</p>
+    <div class="actions"><a class="button" href="downloads/Mirel_Orchestration_Brief.pdf?v=20261214-3" download>Download brief (PDF) ${icon('download')}</a></div></div>
   </div></section>
   <section class="block" id="resource-library"><div class="wrap">
-    ${anchor('featured-ai')}${title('Field guides','Six free workbooks for your team','Each five-page PDF includes a worked example, test cases, linked sources and a fillable worksheet. Save a copy before typing. No email address is required.')}
+    ${anchor('featured-ai')}${title('Field guides','Six free workbooks for your team','Each nine-page PDF includes industry research, a decision tree, three scenarios, a readiness scorecard and a fillable action plan. Save a copy before typing. No email address is required.')}
     <div id="resource-filters" hidden>${['All','Wholesale','E-commerce','Operations','Med spas'].map((s,i)=>`<button aria-pressed="${!i}">${s}</button>`).join('')}</div>
     <span id="resource-status" role="status"></span>
     <div id="workbook-grid">${guides.map(([id,category,name,desc,key])=>`<article data-group="${category}" id="workbook-${id}"><span class="label">${category}</span>
-      <h3>${name}</h3><p>${desc}</p><a class="text-link" aria-label="Open PDF workbook — ${name}" href="downloads/${key}">Open PDF ${icon('diagonal')}</a></article>`).join('')}
+      <h3>${name}</h3><p>${desc}</p><a class="text-link" aria-label="Open PDF workbook — ${name}" href="downloads/${key}?v=20261214-3">Open PDF ${icon('diagonal')}</a></article>`).join('')}
     </div>
     <div id="watch">${link('Watch the AI for Med Spas series on YouTube','https://www.youtube.com/@mirelpartners','diagonal')}</div>
   </div></section>
