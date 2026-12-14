@@ -65,12 +65,12 @@ const results={
   `
 }
 const guides=[
-  ['diagnostic','Operations','Med Spa Growth Diagnostic','Choose one operating issue when several compete for attention.','1M5lJJPibqrgo0yauStt57y1V1laxX6ya'],
-  ['inquiry','Patient journey','From Inquiry to Consultation','Find out where follow-up slows down between the first message and a consultation.','16BiiS6Nf9RxYIIB5s5Ec4XzjEC9cPDV2'],
-  ['economics','Operations','Patient Acquisition Economics','Compare acquisition spend, collections, delivery costs and staff capacity.','1mGLmti2msa0yEaqGU7nyIP_bFciKJuN1'],
-  ['positioning','Patient journey','Premium Positioning and Patient Trust','Check how clearly your practice describes services, supports claims and sets expectations.','1mmAT71IYAJiOZbB8naQIx8HmtidZbpLm'],
-  ['retention','Patient journey','Patient Retention and Reactivation','Review contact preferences and who owns each agreed follow-up.','1vvNxKUMPt2uwCktryxAViJlcVOZxl8ow'],
-  ['ai','AI governance','Responsible AI for Med Spas','Define the task, permitted information, review responsibilities and ongoing costs.','1LwzAmIH0dSUNObmuLdZFqJ7ZTFf7Vkvv']
+  ["sales", "Wholesale", "From Approval to First Order", "Find out whether a new wholesale buyer needs help with access, terms or an opening order.", "Mirel_First_Order.pdf"],
+  ["orders", "Wholesale", "Wholesale Reorders", "Use each buyer’s order history to spot a late reorder and rule out false alarms before a rep makes contact.", "Mirel_Wholesale_Reorders.pdf"],
+  ["clients", "E-commerce", "The Second Purchase", "Test a product refill reminder against usual service and measure repeat purchases, returns and opt-outs.", "Mirel_Product_Refills.pdf"],
+  ["stock", "Operations", "Stock Before a Promotion", "Calculate how many units an online offer can use without putting existing wholesale commitments at risk.", "Mirel_Stock_Allocation.pdf"],
+  ["chart", "Operations", "Sales, Costs and Contribution", "Reconcile two sales reports and test whether a change can cover the cost of software and staff review.", "Mirel_Channel_Contribution.pdf"],
+  ["clinic", "Med spas", "From Inquiry to Consultation", "Follow a booking request through reception, set safe limits for AI drafts and measure attended consultations.", "Mirel_Med_Spa_Reception.pdf"]
 ]
 const questions = [
   ['Problem','Where does the task slow down?','Approved clinics have yet to place a first order.'],
@@ -81,13 +81,13 @@ const questions = [
   ['Measure','What will you compare, and when?','Compare first orders within 30 days and rep time per account.']
 ]
 const resources={
-  title:'Free AI Workflow Planner, Calculator & Med Spa Guides',type:'CollectionPage',
-  description:'Use a free workflow planning sheet, explore the cost calculator or open six practical med spa workbooks. No email form is required.',
+  title:'Free AI Workflow Planner & Beauty Business Workbooks',type:'CollectionPage',
+  description:'Download seven free PDFs for beauty brands, distributors and med spas. Plan an AI workflow, check stock, measure repeat sales or review booking inquiries.',
   body:`
   <section class="intro"><div class="wrap duo">
     <div>${tag('Free resources')}<h1 id="page-title">Plan your first <em>AI workflow.</em></h1>
-    <p class="lead">Start with a recurring problem. Use the planner to define the change, check what it might cost or explore guides for your med spa team.</p>
-    <div class="actions">${link('Use the planner','#planner','down','button')}${link('Med spa workbooks','#resource-library','down')}</div></div>
+    <p class="lead">Choose one recurring problem. Map the task, check the cost or use a workbook to test a change with your team.</p>
+    <div class="actions">${link('Use the planner','#planner','down','button')}${link('Explore six workbooks','#resource-library','down')}</div></div>
     <div class="intro-media">${photo('mirel-workflow','Tablet showing how an inquiry can lead to a booking or staff follow-up',true)}</div>
   </div></section>
   <section class="block" id="planner"><div class="wrap split">
@@ -107,15 +107,15 @@ const resources={
   </div></section>
   <section class="block ice" id="brief"><div class="wrap split">
     ${title('Printable PDF','The Mirèl Orchestration Brief')}
-    <div><p>Record the source, owner, stop rule, measure and review date for an AI task. This two-page PDF includes a fillable brief and a worked example for a clinic reception team.</p>
-    <div class="actions"><a class="button" href="downloads/Mirel_Orchestration_Brief.pdf" download>Download brief (PDF) ${icon('download')}</a></div></div>
+    <div><p>Define what AI can do, who approves the work and when to stop. This two-page PDF includes a fillable form and an example for a skincare brand following up with a newly approved clinic.</p>
+    <div class="actions"><a class="button" href="downloads/Mirel_Orchestration_Brief.pdf?v=20261214-2" download>Download brief (PDF) ${icon('download')}</a></div></div>
   </div></section>
   <section class="block" id="resource-library"><div class="wrap">
-    ${anchor('featured-ai')}${title('Clinic library','Six free med spa workbooks','Open a PDF on Google Drive. No email form is required.')}
-    <div id="resource-filters" hidden>${['All','Operations','Patient journey','AI governance'].map((s,i)=>`<button aria-pressed="${!i}">${s}</button>`).join('')}</div>
+    ${anchor('featured-ai')}${title('Field guides','Six free workbooks for your team','Each five-page PDF includes a worked example, test cases, linked sources and a fillable worksheet. Save a copy before typing. No email address is required.')}
+    <div id="resource-filters" hidden>${['All','Wholesale','E-commerce','Operations','Med spas'].map((s,i)=>`<button aria-pressed="${!i}">${s}</button>`).join('')}</div>
     <span id="resource-status" role="status"></span>
     <div id="workbook-grid">${guides.map(([id,category,name,desc,key])=>`<article data-group="${category}" id="workbook-${id}"><span class="label">${category}</span>
-      <h3>${name}</h3><p>${desc}</p><a class="text-link" aria-label="Open workbook — ${name}" href="https://drive.google.com/file/d/${key}/view?usp=drivesdk">Open workbook ${icon('diagonal')}</a></article>`).join('')}
+      <h3>${name}</h3><p>${desc}</p><a class="text-link" aria-label="Open PDF workbook — ${name}" href="downloads/${key}">Open PDF ${icon('diagonal')}</a></article>`).join('')}
     </div>
     <div id="watch">${link('Watch the AI for Med Spas series on YouTube','https://www.youtube.com/@mirelpartners','diagonal')}</div>
   </div></section>
