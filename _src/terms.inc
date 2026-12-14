@@ -52,7 +52,7 @@
           <section class="lp-section" id="reviews">
             <h2>06 / Strategy Reviews and potential engagements</h2>
             <p>A <a href="book.html#booking">Strategy Review</a> is a free introductory conversation focused on one operating problem. Requesting or booking a review does not create a paid client relationship or require either party to proceed with services. Meeting availability is managed through the linked scheduling provider.</p>
-            <p>The free review takes 20 minutes. Google Calendar reserves a 45-minute slot. An audit, implementation and ongoing support are separate services. Published price ranges are estimates for planning purposes. Any paid engagement requires a separate written agreement covering the scope, fees, responsibilities, data access, permissions and any applicable measures or cancellation terms.</p>
+            <p>The free review takes 30 minutes. Google Calendar reserves a 45-minute slot. An audit, implementation and ongoing support are separate services. Published price ranges are estimates for planning purposes. Any paid engagement requires a separate written agreement covering the scope, fees, responsibilities, data access, permissions and any applicable measures or cancellation terms.</p>
             <p>Keep initial inquiries and booking notes at the business level. Please do not submit identifiable customer data, patient records, protected health information or other sensitive personal information through general contact channels, scheduling fields or ordinary email. Any necessary access to sensitive information must be arranged separately before it is requested or shared.</p>
           </section>
 

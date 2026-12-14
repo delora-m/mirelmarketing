@@ -19,7 +19,7 @@ const services = {
     ],true)}</div>
   </div></section>
   <section class="block ice" id="engagement"><div class="wrap">
-    ${anchor('scope-and-fees')}${title('Scope and fees','What does a project cost?',`Start with a free 20-minute Strategy Review. The ranges below are planning estimates in US dollars. We quote each paid stage separately once we understand your needs.`)}
+    ${anchor('scope-and-fees')}${title('Scope and fees','What does a project cost?',`Start with a free 30-minute Strategy Review. The ranges below are planning estimates in US dollars. We quote each paid stage separately once we understand your needs.`)}
     <div class="deliverables">
     ${[
       ['Business systems audit','$300–$750','We review your processes, software and records with the people who use them.','A map of where work stalls, a baseline and a ranked list of fixes with the evidence behind each.'],

@@ -119,7 +119,7 @@ const resources={
     </div>
     <div id="watch">${link('Watch the AI for Med Spas series on YouTube','https://www.youtube.com/@mirelpartners','diagonal')}</div>
   </div></section>
-  ${closing('Want a second opinion on your plan?','Talk through the task with Irem. A short description is enough for a free 20-minute review.')}
+  ${closing('Want a second opinion on your plan?','Talk through the task with Irem. A short description is enough for a free 30-minute review.')}
   `
 }
 export const evaluation={results,resources}

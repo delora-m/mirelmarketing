@@ -30,12 +30,12 @@ const about={
   `
 }
 const booking = {
-  title:'Book a Free 20-Minute Strategy Review',type:'ContactPage',
-  description:'Talk with founder Irem Delora about an order, follow-up or operational bottleneck. The first 20-minute review is free. No software access or customer data needed.',
+  title:'Book a Free 30-Minute Strategy Review',type:'ContactPage',
+  description:'Talk with founder Irem Delora about an order, follow-up or operational bottleneck. The first 30-minute review is free. No software access or customer data needed.',
   body:`
   <section class="intro booking" id="booking"><div class="wrap duo">
     <div>${tag('With founder Irem Delora')}<h1 id="page-title">Book a free <em>Strategy Review.</em></h1>
-      <p class="lead">Bring one example of a missed sale or a task that takes too long. In 20 minutes, we’ll identify a practical next step and how you could measure it.</p>
+      <p class="lead">Bring one example of a missed sale or a task that takes too long. In 30 minutes, we’ll identify a practical next step and how you could measure it.</p>
       <p class="topic" hidden></p>
       <div class="booking-action">${reserve()}<p class="fine">${reviewNote} Google Meet details arrive with your booking.</p></div>
       <p class="alternative">Prefer email or can’t find a time? <a href="${letter('Strategy Review inquiry')}">Email Irem</a>.</p>
@@ -63,7 +63,7 @@ const booking = {
   </div></section>
   ${faq([
     ['Can I bring a question about my existing software?','Yes. A tool name and the task you want to improve are enough. We won’t ask you to sign in or share your screen with live records.'],
-    ['Why is the calendar slot longer?','Our initial conversation takes 20 minutes. Google Calendar holds 45 minutes when you reserve a time. You can finish after the initial review.'],
+    ['Why is the calendar slot longer?','Our initial conversation takes 30 minutes. Google Calendar holds 45 minutes when you reserve a time. You can finish after the initial review.'],
     ['What if I can’t use Google Calendar?',`Email <a href="mailto:${email}">${email}</a> with a time zone, a few possible times and a short description of your business.`]
   ],'Booking details')}
   <div class="wrap return-action">${link('Back to booking','#booking','arrow','button')}</div>
@@ -71,7 +71,7 @@ const booking = {
 }
 const contact = {
   title:'Contact Mirèl Partners',type:'ContactPage',
-  description:'Contact founder Irem Delora about AI workflows, wholesale reorders, e-commerce or operations. Send an email or schedule a free 20-minute Strategy Review.',
+  description:'Contact founder Irem Delora about AI workflows, wholesale reorders, e-commerce or operations. Send an email or schedule a free 30-minute Strategy Review.',
   body:`
   <section class="intro"><div class="wrap duo">
     <div>${tag('Contact Mirèl')}<h1 id="page-title">Talk to <em>Irem.</em></h1>
@@ -95,7 +95,7 @@ const contact = {
   </div></section>
   <section class="block" id="explore"><div class="wrap split">
     ${title('Free strategy review','Prefer a conversation?')}
-    <div><p>Book a 20-minute Google Meet with Irem to identify your next step. No preparation or access to your systems is required.</p><div class="actions">${book()}${link('See estimated fees','services.html#scope-and-fees')}</div></div>
+    <div><p>Book a 30-minute Google Meet with Irem to identify your next step. No preparation or access to your systems is required.</p><div class="actions">${book()}${link('See estimated fees','services.html#scope-and-fees')}</div></div>
   </div></section>
   `
 }

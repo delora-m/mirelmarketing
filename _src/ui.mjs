@@ -66,5 +66,5 @@ export const closing = (heading='Where are you losing time or sales?',copy='Brin
   <section class="closing" id="next-step"><div class="wrap duo"><div>${tag('Free strategy review')}<h2>${heading}</h2></div>
     <div><p>${copy}</p><div class="actions">${book()}${link('Email Irem','mailto:'+email,'diagonal')}</div></div>
   </div></section>`
-export const reviewTime = '20 minutes'
-export const reviewNote = 'Google Calendar reserves 45 minutes for the 20-minute review.'
+export const reviewTime = '30 minutes'
+export const reviewNote = 'Google Calendar reserves 45 minutes for the 30-minute review.'
