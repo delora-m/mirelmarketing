@@ -1,4 +1,4 @@
-import { writeFileSync } from 'node:fs'
+import { readFileSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { domain, email, social, esc, icon, link, book, socialLinks } from './ui.mjs'
 import { home } from './home.mjs'
@@ -8,6 +8,7 @@ import { company } from './company.mjs'
 
 process.chdir(fileURLToPath(new URL('..',import.meta.url)))
 const updated = '2026-12-14'
+const silverPaint = readFileSync('_src/silver.svg','utf8').trim()
 const pages = {index:home,...solutions,...evaluation,...company}
 const url = slug => domain + (slug==='index'?'':slug+'.html')
 const logo = '<a href="index.html" aria-label="Mirèl Partners home" class="brand">MIRÈL <span>PARTNERS</span></a>'
@@ -81,7 +82,7 @@ function render(slug,meta) {
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/dmsans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=${updated}-blue">
+  <link rel="stylesheet" href="style.css?v=${updated}-silver-2">
   <script defer src="site.js?v=${updated}"></script>${noindex?'':`
   <link rel="canonical" href="${url(slug)}">
   <meta property="og:type" content="website">
@@ -98,7 +99,7 @@ function render(slug,meta) {
   <script type="application/ld+json">${schema(slug,meta)}</script>`}
 </head>
 <body class="page-${slug}">
-  ${header(slug)}
+  ${header(slug)}${slug!=='index' && meta.body.includes('<svg') ? '\n  '+silverPaint : ''}
   <main id="main-content" tabindex="-1">
     ${meta.body}
   </main>

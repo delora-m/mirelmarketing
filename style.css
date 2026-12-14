@@ -424,3 +424,83 @@ textarea::placeholder{color:#506179}
   #workbook-grid{grid-template-columns:minmax(0,1fr)}
   #workbook-grid article{padding:1.5rem}
 }
+
+/* Cool silver picks up the highlights on the jar lid. */
+:root {
+  --silver-edge: linear-gradient(120deg, #f8fdff, #98acc4 19%, #fcffff 40%, #fff 48%, #869ab4 78%, #e8f2ff);
+  --silver-surface: linear-gradient(112deg, #e9eff6 0%, #fbfdff 14%, #dce3eb 30%, #f8fbff 44%, #fff 50%, #f3f6fa 61%, #dce3eb 85%, #f5f9fd 100%);
+  --silver-dial: linear-gradient(125deg, #a3b1c3, #e5eaf2 18%, #fff 34%, #e9eef4 47%, #c6d0df 74%, #f5fbff 95%);
+}
+.mast {
+  border-bottom-color:transparent;
+  background:linear-gradient(white,white) padding-box, linear-gradient(100deg,#dce8f4,#a4b4c8 18%,#fcfdff 34%,#c0cddd 44%,#f2f6fb 70%,#92a6bf 92%,#e5eef9) border-box;
+}
+.signal {
+  border-color:transparent;
+  background:var(--silver-surface) padding-box, var(--silver-edge) border-box;
+  color:#324967;
+}
+.signal:hover,.signal:focus-visible {
+  background:linear-gradient(115deg,#eef5ff,#fff 47%,#e1ebf9) padding-box,var(--silver-edge) border-box;
+}
+.signal-icon {
+  background:radial-gradient(circle at 35% 23%,#f7fcff 0%,#e1edff 49%,#ccddf6 94%);
+  color:var(--blue);
+}
+.steps li:before {
+  background:var(--silver-dial);
+  color:#173e81;
+}
+.intro .book-card {
+  border-color:transparent;
+  background:linear-gradient(125deg,#f2f6fb 0%,#fff 20%,#fff 65%,#edf2f8 94%,#f9fcff) padding-box,var(--silver-edge) border-box;
+}
+
+/* Additional silver finishes for the interior pages only. */
+:root {
+  --silver-rule:linear-gradient(106deg,#8997ab 0%,#d6dee7 9%,#a6b2c3 16%,#f9fcff 30%,#b6c1d0 46%,#8a9aad 70%,#f1f6fc 86%,#bcc8d7);
+  --silver-ink:linear-gradient(114deg,#344356 8%,#7b8898 28%,#404e62 51%,#7b8898 71%,#3b4b61);
+}
+/* Existing rules carry the same cool reflection as the page header. */
+:where(body:not(.page-index)) main .eyebrow::before {
+  background:linear-gradient(108deg,#536883,#bac6d4 26%,#8492a6 46%,#f4f8fd 56%,#7c899d 84%,#536883);
+}
+:where(body:not(.page-index)) main .closing .eyebrow::before {
+  background:linear-gradient(109deg,#95a6bb,#fff 32%,#a5b4c7 57%,#f1f6ff);
+}
+:where(body:not(.page-index)) :is(
+  .columns>article, .industry-list, .industry-list article,
+  .deliverables, .deliverables article, .email-options, .email-options a,
+  .intro .book-card .byline, .accordions, .accordions details,
+  .ticks li+li, .table-block thead th, .legal-links
+) {
+  border-image:var(--silver-rule) 1;
+}
+/* Only colour stops change. The existing icon outlines and strokes are retained. */
+@media (forced-colors:none) {
+  .columns>article>svg.icon {
+    stroke:url(#mirel-brushed) #506179;
+  }
+  .columns .i-search circle, .columns .i-shield path:first-of-type,
+  .columns .i-mail rect, .columns .i-calendar rect, .columns .i-layers path, .columns .i-report path {
+    fill:url(#mirel-polish) none;
+  }
+  .ticks li>.icon, .copy:not(:hover,:focus-visible) .icon,
+  :where(body:not(.page-index)) main .text-link:not(:hover,:focus-visible) .icon, .direct-address:not(:hover,:focus-visible) .icon {
+    stroke:url(#mirel-steel) #53637a;
+  }
+  :where(body:not(.page-index)) main .closing .text-link .icon {stroke:currentColor}
+  @supports (background-clip:text) or (-webkit-background-clip:text) {
+    :where(body:not(.page-index)) .accordions summary:not(:hover,:focus-visible)::after,
+    .legal-toc summary:not(:hover,:focus-visible)::after {
+      background:var(--silver-ink);
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+    }
+  }
+}
+.page-resources #resource-filters button[aria-pressed=false]:not(:hover,:focus-visible) {
+  border-color:transparent;
+  background:linear-gradient(white,white) padding-box,linear-gradient(115deg,#6e7f95 2%,#acb8c7 28%,#68788a 44%,#c5ceda 59%,#728298 78%,#7387a0) border-box;
+}
