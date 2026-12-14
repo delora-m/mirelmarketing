@@ -88,7 +88,7 @@ const resources={
     <div>${tag('Free resources')}<h1 id="page-title">Plan your first <em>AI workflow.</em></h1>
     <p class="lead">Start with a recurring problem. Use the planner to define the change, check what it might cost or explore guides for your med spa team.</p>
     <div class="actions">${link('Use the planner','#planner','down','button')}${link('Med spa workbooks','#resource-library','down')}</div></div>
-    <div class="intro-media">${photo('mirel-analysis','Hands checking business figures on a tablet',true)}</div>
+    <div class="intro-media">${photo('mirel-workflow','Tablet showing how an inquiry can lead to a booking or staff follow-up',true)}</div>
   </div></section>
   <section class="block" id="planner"><div class="wrap split">
     <div>${anchor('start-here')}${title('Commerce worksheet','Map a task in six questions.','Use the example or write your own answers. Your entries stay in this page until you leave or reload it. Keep out names, order IDs and private details.')}
