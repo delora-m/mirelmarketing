@@ -63,7 +63,7 @@ const audiences = {
     </article>`).join('')}</div>
   </div></section>
   <section class="block ice"><div class="wrap duo"><div>${title('For clinic teams','Running a med spa?','Explore nonclinical support for reception, consultation scheduling and operational reporting. We can start with aggregate figures.')}
-    ${link('AI for med spas','ai-for-med-spas.html')}</div><div>${photo('mirel-practice','Illustration of a med spa reception area')}</div></div></section>
+    ${link('AI for med spas','ai-for-med-spas.html')}</div><div>${photo('mirel-reception','Med spa reception desk with treatment rooms beyond')}</div></div></section>
   ${closing('Which sales channel needs attention?')}
   `
 }
@@ -118,7 +118,7 @@ const clinics = {
   title:'AI for Med Spas | Inquiry Follow-Up and Operations',
   description:'Explore staff-reviewed AI workflows for med spa reception, booking follow-up and reporting. Start with a free conversation using business-level information.',
   body:`
-  ${imgHero('AI for med spas','Help reception follow up on <em>every inquiry.</em>','We review how your practice handles inquiries, bookings and reporting. Then we design nonclinical workflows that route questions, prepare replies and flag unfinished tasks for staff.',photo('mirel-practice','Illustrative med spa reception area',true),'See examples','#applications')}
+  ${imgHero('AI for med spas','Help reception follow up on <em>every inquiry.</em>','We review how your practice handles inquiries, bookings and reporting. Then we design nonclinical workflows that route questions, prepare replies and flag unfinished tasks for staff.',photo('mirel-scheduling','Reception team member reviewing the med spa appointment calendar',true),'See examples','#applications')}
   <section class="block" id="applications"><div class="wrap">
     ${anchor('opportunity')}${title('Where AI can help','Three jobs for a busy practice')}
     ${columns([
