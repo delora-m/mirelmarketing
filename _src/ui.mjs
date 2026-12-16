@@ -46,7 +46,10 @@ export const reserve = () => link('Choose a time on Google Calendar',calendar,'d
 export const pair = (label,url) => `<div class="actions">${book()}${label?link(label,url,url.startsWith('#')?'down':'arrow'):''}</div>`
 export const letter = (subject,body='') => 'mailto:'+email+'?subject='+encodeURIComponent(subject)+(body?'&body='+encodeURIComponent(body):'')
 export const socialLinks = () => Object.entries(social).map(([label,url])=>link(label,url,'diagonal','social')).join('')
-export const portrait = (priority=false) => `<img src="images/mirel-founder-portrait-800.webp" width="800" height="1000" alt="Irem Delora, founder of Mirèl Partners" ${priority?'fetchpriority="high"':'loading="lazy"'}>`
+export const portrait = (priority=false) => {
+  const [file,width,height] = priority ? ['irem-delora.webp',1134,1387] : ['irem-delora-profile.webp',256,313]
+  return `<img src="images/${file}" width="${width}" height="${height}" alt="Irem Delora, founder of Mirèl Partners" ${priority?'fetchpriority="high"':'loading="lazy"'}>`
+}
 export const founder = () => `<a class="byline" href="about.html#founder">${portrait()}<span><strong>Irem Delora</strong>Founder, Mirèl Partners</span></a>`
 export const photo = (asset,alt,priority=false) => {
   const legacy = asset.startsWith('mirel-')
